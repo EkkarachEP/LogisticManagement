@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+
+# เอกสาร/config ของโปรเจคเดิม (thaibaan) ที่โคลนมา — เก็บไว้อ้างอิงบนเครื่อง ไม่ commit
+_archive-thaibaan/
+
+# Claude Code (project-level settings — ไม่ commit เพราะมี local permissions)
+.claude/settings.local.json
+
+# MCP config (มี access token)
+.mcp.json
+.mcp-hash
