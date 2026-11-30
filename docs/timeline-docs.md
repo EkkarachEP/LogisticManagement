@@ -1,4 +1,4 @@
-<!-- Created: 2026-11-29 | Updated: 2026-11-29 -->
+<!-- Created: 2026-11-29 | Updated: 2026-11-30 -->
 
 # Timeline Docs — สารบัญเอกสารใน `docs/`
 
@@ -9,6 +9,12 @@ Status labels: `Active` | `Final` | `Draft` | `Pending` | `Superseded` | `Resear
 | ไฟล์ | สถานะ | สร้าง | หมายเหตุ |
 |------|-------|------|---------|
 | `plans/implementation-plan-v1.md` | Active (implement แล้ว P0–P7, P8 บางส่วน · 2026-11-29) | 2026-11-29 | แผน implement 9 phase (P0–P8) · ~12–14 วัน · สมมติ Q4 = ไม่ cache · v1 เก็บไฟล์ JSON แทน DB · โค้ดอยู่ใน repo นี้ (`apps/`) · 11 backlog tasks รอสร้าง |
+
+## Explainers
+
+| ไฟล์ | สถานะ | สร้าง | หมายเหตุ |
+|------|-------|------|---------|
+| `explainers/google-api-units.html` | Active | 2026-11-30 | หน้า HTML สรุป Google API ของแอป v1 · 1 หน่วยคืออะไร · ตัวคำนวณหน่วย/ราคาต่อเที่ยว (1–5 จุด) · ตัวอย่างจริง บางนา→รังสิต→อยุธยา→สระบุรี · ผลจำลองงบ 100 บาท · โควตาฟรี/เครดิตทดลอง · ทางเลือกลดค่าใช้จ่ายเส้นทางประจำ |
 
 ## Test Cases
 
