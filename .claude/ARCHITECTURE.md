@@ -1,6 +1,27 @@
-<!-- Created: 2026-11-28 | Updated: 2026-11-28 -->
+<!-- Created: 2026-11-28 | Updated: 2026-11-29 -->
 
 # Architecture — LogisticManagement (Website Logistic)
+
+## ✅ สิ่งที่สร้างจริงตอนนี้ (v1 — Web App จัดเส้นทางส่งของ, 2026-11-29)
+
+> ส่วนนี้คือของจริง — หัวข้อถัดลงไป (shipment / AWB / D365 / roles) **ยังเป็นของโปรเจคต้นแบบ ไม่ได้ใช้ใน v1**
+> requirement: `docs/requirement/requirement-v1.md` · แผน: `docs/plans/implementation-plan-v1.md` · test cases: `docs/test-cases/test-cases-v1.md`
+
+```
+apps/api  (Node + Express + TS)              apps/web  (React + Vite + TS)
+  routes/  locations · vehicles · places        pages/  Plan · History · Report · Data
+           trips · reports                      components/RouteMap (@vis.gl/react-google-maps)
+  trips/planTrip      ── validate R1–R3         api.ts → API (VITE_API_BASE_URL)
+  routing/nearestNeighbor (pure, R4/R5)         i18n.tsx (ทุก label ไทย/EN)
+  google/googleGateway ── จุดเดียวที่เรียก Google · field mask คงที่ · log ทุก call
+  storage/ JsonCollection (ไฟล์ JSON atomic) · JsonlLog (log รายเดือน)
+  data/    seed/ · pricing.json · *.json (runtime, gitignore) · google-api-calls/
+```
+
+- **ไม่มี database ใน v1** — ไฟล์ JSON ผ่าน repository interface · API ต้องรัน **โปรเซสเดียว**
+- **ไม่ cache ระยะทาง** (Q4 = ก) — Route Matrix ทุกครั้งที่วางเที่ยว · ไม่เก็บ polyline
+- Google key: server key ใน `apps/api/.env` · browser key ใน `apps/web/.env.local` (แสดงแผนที่เท่านั้น)
+- ไม่มี login — ใช้ในเครือข่ายภายใน
 
 > ที่มาของข้อมูลทั้งหมดในไฟล์นี้: `docs/requirement/BLUEPRINT.pdf` (Blueprint — ⏳ กำลังทำใหม่)
 > ⚠️ เนื้อหา domain ด้านล่างยกมาจากโปรเจคต้นแบบ — **ต้องตรวจทานใหม่เมื่อ Blueprint ใหม่เสร็จ**

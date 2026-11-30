@@ -10,3 +10,16 @@ _archive-thaibaan/
 # MCP config (มี access token)
 .mcp.json
 .mcp-hash
+
+# Node / apps
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+*.local
+
+# apps/api runtime data (seed/ and pricing.json are committed)
+apps/api/data/*.json
+!apps/api/data/pricing.json
+apps/api/data/google-api-calls/

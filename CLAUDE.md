@@ -23,11 +23,14 @@ alias lgmdev='cd C:/AIPrj/LogisticManagement && claude'
 ระบบ **Website Logistic** ของ Quick Transformation เชื่อมกับ **D365 BC**
 ครอบคลุม: ขนส่งทางเรือ · ทางอากาศ · เข้ารับ/ฝากส่งพัสดุ · เคลม · คืนพัสดุ · ใบลดหนี้/เพิ่มหนี้
 
-| Repo | Path | หน้าที่ | สถานะ |
+| ส่วน | Path | หน้าที่ | สถานะ |
 |------|------|--------|-------|
-| **Docs** (this) | `.` | requirement, docs, backlog, memory | ✅ |
-| **Frontend** | `../frontend` | Angular app | ⏳ ยังไม่มี |
-| **Backend** | `../LogisticManagement-api` | API + PostgreSQL + Valkey | ⏳ ยังไม่มี |
+| **Docs** | `.` | requirement, docs, backlog, memory | ✅ |
+| **Backend** | `apps/api` | Node + Express + TS · เก็บข้อมูลเป็นไฟล์ JSON (ยังไม่มี DB) | ✅ v1 |
+| **Frontend** | `apps/web` | React + Vite + TS · Google Maps | ✅ v1 |
+
+> v1 (2026-11-29) = **Web App จัดเส้นทางส่งของ** — โค้ดอยู่ใน repo นี้ (npm workspaces) ไม่ได้แยก repo
+> รัน: `npm install` → `npm run dev:api` + `npm run dev:web` · test: `npm test` · ดู `README.md`
 
 **Source of truth ของ requirement:** `docs/requirement/BLUEPRINT.pdf` (Blueprint — ⏳ กำลังทำใหม่)
 + mockup / spec — ⏳ ยังไม่มี (ทำหลัง Blueprint)

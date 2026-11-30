@@ -1,0 +1,12 @@
+{
+  "currency": "USD",
+  "checkedAt": "2026-11-29",
+  "source": "https://developers.google.com/maps/billing-and-pricing/pricing",
+  "skus": {
+    "Routes: Compute Route Matrix Essentials": { "pricePer1000": 5.0, "freePerMonth": 10000 },
+    "Routes: Compute Routes Essentials": { "pricePer1000": 5.0, "freePerMonth": 10000 },
+    "Places: Autocomplete Requests": { "pricePer1000": 2.83, "freePerMonth": 10000 },
+    "Places: Place Details Essentials": { "pricePer1000": 5.0, "freePerMonth": 10000 },
+    "Geocoding": { "pricePer1000": 5.0, "freePerMonth": 10000 }
+  }
+}

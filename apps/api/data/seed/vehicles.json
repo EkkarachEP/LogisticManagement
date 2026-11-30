@@ -1,0 +1,5 @@
+[
+  { "id": 1, "vehicleCode": "TRK-01", "vehicleName": "รถ 6 ล้อ คันที่ 1 (ตัวอย่าง)", "plateNumber": "70-1234", "driverName": "คนขับ 1", "homeWarehouseLocationId": 1, "isActive": true, "createdAt": "2026-11-29T00:00:00.000Z" },
+  { "id": 2, "vehicleCode": "TRK-02", "vehicleName": "รถ 6 ล้อ คันที่ 2 (ตัวอย่าง)", "plateNumber": "70-5678", "driverName": "คนขับ 2", "homeWarehouseLocationId": 2, "isActive": true, "createdAt": "2026-11-29T00:00:00.000Z" },
+  { "id": 3, "vehicleCode": "TRK-03", "vehicleName": "รถ 10 ล้อ คันที่ 3 (ตัวอย่าง)", "plateNumber": "71-9012", "driverName": "คนขับ 3", "homeWarehouseLocationId": 3, "isActive": true, "createdAt": "2026-11-29T00:00:00.000Z" }
+]

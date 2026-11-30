@@ -1,6 +1,6 @@
 # team-memory.md — LogisticManagement Shared Memory
 
-> อัปเดตล่าสุด: 28 พ.ย. 2026 — เริ่มโปรเจคใหม่ (ลอกโครงจาก sabuy-logistic-docs)
+> อัปเดตล่าสุด: 29 พ.ย. 2026 — v1 Web App จัดเส้นทางส่งของ (apps/api + apps/web)
 >
 > ไฟล์นี้คือ "ข้อเท็จจริงกลาง" ที่ทุก agent/session ต้องอ่านก่อนเริ่มงาน
 > ถ้าข้อมูลขัดแย้งกับ `CLAUDE.md` → ยึด `CLAUDE.md`
@@ -16,16 +16,17 @@
 | เจ้าของระบบ | Quick Transformation (โปรเจค demo — ไม่มีลูกค้า) |
 | ผู้พัฒนา | Quick Transformation Public Company Limited |
 | Blueprint | ⏳ กำลังทำใหม่ |
-| Docs Repo (นี่) | `C:/AIPrj/LogisticManagement` |
-| Frontend Repo | `../frontend` — Angular · ⏳ ยังไม่มี |
-| Backend Repo | `../LogisticManagement-api` — ⏳ ยังไม่มี |
+| Repo | `C:/AIPrj/LogisticManagement` — docs + โค้ด (npm workspaces) |
+| Frontend | `apps/web` — React + Vite + TS |
+| Backend | `apps/api` — Node + Express + TS · ไฟล์ JSON แทน DB |
 | Task prefix | `LGM-` |
 
-### สถานะปัจจุบันของโปรเจค (อัปเดต 2026-11-28)
+### สถานะปัจจุบันของโปรเจค (อัปเดต 2026-11-29)
 
-- เริ่มโปรเจคใหม่ — ยังไม่มี task, ยังไม่มี repo code
+- **v1 = Web App จัดเส้นทางส่งของ** (requirement-v1) — backend + frontend ทำแล้ว · task LGM-1..11
+- ตัดสินแล้ว: ไม่ cache ระยะทาง (Q4) · React · เก็บไฟล์แทน DB · โค้ดอยู่ใน repo นี้ · ไม่มี login
+- ⚠️ หัวข้อ Scope / Roles / Lifecycle / Business Rules ด้านล่างยังเป็นของโปรเจคต้นแบบ (shipment) — **ไม่ใช่ขอบเขต v1**
 - Blueprint กำลังทำใหม่ · mockup ยังไม่มี
-- ⚠️ หัวข้อ Scope / Roles / Lifecycle / Business Rules ด้านล่าง **ยกมาจากโปรเจคต้นแบบ** — ตรวจทานใหม่เมื่อ Blueprint เสร็จ
 - สถานะงาน/ลำดับถัดไป → `.claude/CHECKLIST.md` + backlog (`backlog task list --plain`)
 
 ---
